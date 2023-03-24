@@ -1,6 +1,18 @@
 # Welcome to the kubernetes wiki!  
 # Kubernetes Architecture and It's Components
 ![image](https://user-images.githubusercontent.com/115966808/227559209-95505f77-2017-4266-8d47-14bb273e490b.png)
+### etcd
+#### Install etcd
+1. Download Binaries   
+``` curl -L https://github.com/etcd-io/etcd/releases/download/v3.3.11/etcdv3.3.11-linux-amd64.tar.gz -o etcd-v3.3.11-linux-amd64.tar.gz``` 
+2. Extract  
+```tar xzvf etcd-v3.3.11-linux-amd64.tar.gz``` 
+3. Run etcd service  
+```tar xzvf etcd-v3.3.11-linux-amd64.tar.gz```
+4. Assign key values.  
+```./etcdctl set key1 value1```
+5. Get the key value.  
+```./etcdctl get key1``` 
 # Kubernetes Objects 
 ### Container
 ### Pod
