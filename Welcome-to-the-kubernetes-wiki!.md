@@ -45,7 +45,7 @@ POD Eviction Timeout = 5m
 ```wget https://storage.googleapis.com/kubernetes-release/release/v1.13.0/bin/linux/amd64/kubelet```
 #### Kubelet options  
 ```ps -aux | grep kubelet``` 
-### 5. Kubeproxy  
+### 6. Kubeproxy  
  #### Installing  
 ```wget https://storage.googleapis.com/kubernetes-release/release/v1.13.0/bin/linux/amd64/kube-proxy``` 
 
