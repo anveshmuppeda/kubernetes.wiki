@@ -53,7 +53,10 @@ POD Eviction Timeout = 5m
 
 ## Kubernetes Objects 
 ### Container
-### Pod
+### Pod  
+Command to check the pod details node wise:  
+```kubectl get pods -o wide```  
+
 ### Replicaset
 ### Deployment
 ### Daemonset
