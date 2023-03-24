@@ -34,8 +34,21 @@ POD Eviction Timeout = 5m
 Installing kube-scheduler   
 ```wget https://storage.googleapis.com/kubernetes-release/release/v1.13.0/bin/linux/amd64/kube-scheduler```  
 View kube-scheduler options - kubeadm   
-```cat /etc/kubernetes/manifests/kube-scheduler.yaml``` 
- 
+```cat /etc/kubernetes/manifests/kube-scheduler.yaml```  
+### 5. Kubelet  
+#### Functionalities  
+* Register Node  
+* Create PODs  
+* Monitor Node & PODs  
+#### Installing  
+```wget https://storage.googleapis.com/kubernetes-release/release/v1.13.0/bin/linux/amd64/kubelet```
+#### Kubelet options  
+```ps -aux | grep kubelet``` 
+ #### Installing  
+```wget https://storage.googleapis.com/kubernetes-release/release/v1.13.0/bin/linux/amd64/kube-proxy``` 
+### 5. Kubeproxy  
+
+
 ***
 
 ## Kubernetes Objects 
