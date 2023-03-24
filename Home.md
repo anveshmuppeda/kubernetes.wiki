@@ -1,5 +1,5 @@
-# Welcome to the kubernetes wiki!  
-# Kubernetes Architecture and It's Components
+## Welcome to the kubernetes wiki!  
+## Kubernetes Architecture and It's Components
 ![image](https://user-images.githubusercontent.com/115966808/227559209-95505f77-2017-4266-8d47-14bb273e490b.png)
 ### 1. etcd
 #### Install etcd
@@ -21,7 +21,20 @@
 4. Update ETCD. 
 5. Communicate with Scheduler. 
 6. Communicate with kubelet.  
-# Kubernetes Objects 
+### 3. Kube Controller Manager.  
+#### Functionalities of Kube-Controller Manager  
+1. Watch Status  
+2. Remidiate Situation   
+#### Default Values  
+```
+Node Monitor Period = 5s
+Node Monitor Grace Period = 40s
+POD Eviction Timeout = 5m
+```
+
+***
+
+## Kubernetes Objects 
 ### Container
 ### Pod
 ### Replicaset
