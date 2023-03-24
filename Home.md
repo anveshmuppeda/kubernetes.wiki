@@ -1,7 +1,7 @@
 # Welcome to the kubernetes wiki!  
 # Kubernetes Architecture and It's Components
 ![image](https://user-images.githubusercontent.com/115966808/227559209-95505f77-2017-4266-8d47-14bb273e490b.png)
-### etcd
+### 1. etcd
 #### Install etcd
 1. Download Binaries   
 ``` curl -L https://github.com/etcd-io/etcd/releases/download/v3.3.11/etcdv3.3.11-linux-amd64.tar.gz -o etcd-v3.3.11-linux-amd64.tar.gz``` 
@@ -13,6 +13,14 @@
 ```./etcdctl set key1 value1```
 5. Get the key value.  
 ```./etcdctl get key1``` 
+### 2. Kube-API server. 
+#### Functionalities of Kube-API server.  
+1. Authenticate User.  
+2. Validate Request.  
+3. Retrieve Data. 
+4. Update ETCD. 
+5. Communicate with Scheduler. 
+6. Communicate with kubelet.  
 # Kubernetes Objects 
 ### Container
 ### Pod
