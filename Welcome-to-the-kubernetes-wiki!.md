@@ -30,7 +30,12 @@ Node Monitor Period = 5s
 Node Monitor Grace Period = 40s
 POD Eviction Timeout = 5m
 ```
-
+### 4. Kube-Scheduler  
+Installing kube-scheduler
+```wget https://storage.googleapis.com/kubernetes-release/release/v1.13.0/bin/linux/amd64/kube-scheduler```  
+View kube-scheduler options - kubeadm   
+```cat /etc/kubernetes/manifests/kube-scheduler.yaml``` 
+ 
 ***
 
 ## Kubernetes Objects 
