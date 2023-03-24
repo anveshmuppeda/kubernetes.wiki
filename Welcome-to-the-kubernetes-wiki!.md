@@ -57,7 +57,10 @@ POD Eviction Timeout = 5m
 Command to check the pod details node wise:  
 ```kubectl get pods -o wide```  
 
-### Replicaset
+### Replicaset  
+Command to override the existing definitions:  
+```kubectl replace -f replicaset.yamml```  
+
 ### Deployment
 ### Daemonset
 ### Statefulset
