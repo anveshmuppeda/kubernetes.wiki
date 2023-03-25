@@ -76,11 +76,21 @@ metadata:
 kubectl get pods --selector app=nginx  
 kubectl get pods --l app=nginx  
 ```
-
+To add a label to an existing resource, you can use the following command:  
+```
+# this will create a label “group” with a value of “main”  
+kubectl label pod/metadata-demo group=main  
+```
+You can also remove the label using this command:
+```
+# remove the “group” label from the resource  
+kubectl label pod/metadata-demo group-  
+```
 
 ***
 
 ## Commands  
  Generate POD Manifest YAML file (-o yaml). Don't create it(--dry-run)  
+
 ```kubectl run nginx --image=nginx --dry-run=client -o yaml``` 
  
