@@ -64,7 +64,21 @@ Command to override the existing definitions:
 ### Deployment
 ### Daemonset
 ### Statefulset
-### 
+### Labels and Selector  
+```
+metadata:
+  name: label-demo
+  labels:
+    environment: production
+    app: nginx
+```
+```
+kubectl get pods --selector app=nginx  
+```
+
+
+***
+
 ## Commands  
  Generate POD Manifest YAML file (-o yaml). Don't create it(--dry-run)  
 ```kubectl run nginx --image=nginx --dry-run=client -o yaml``` 
