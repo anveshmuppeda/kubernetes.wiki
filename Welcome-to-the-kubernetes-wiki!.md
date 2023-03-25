@@ -74,6 +74,7 @@ metadata:
 ```
 ```
 kubectl get pods --selector app=nginx  
+kubectl get pods --l app=nginx  
 ```
 
 
