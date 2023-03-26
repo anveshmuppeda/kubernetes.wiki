@@ -122,6 +122,17 @@ A toleration "matches" a taint if the keys are the same and the effects are the 
 * the operator is **Exists** (in which case no value should be specified). 
 * the operator is **Equal** and the values are equal.  
 
+### Node Selector  
+This node selector helpful to schedule the pods on to specific node.  
+First we need to add the labels to the required node.  
+```
+kubectl label nodes nodename size=t2micro
+```
+Then we need to add the below code into the definition file.   
+```
+nodeSelector:
+    size: t2micro
+```
 
 ***
 
