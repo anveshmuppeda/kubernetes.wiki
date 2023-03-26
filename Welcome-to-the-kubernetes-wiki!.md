@@ -98,6 +98,7 @@ The effect must be
 * NoSchedule
 * PreferNoSchedule
 * NoExecute  
+
 Currently taint can only apply to node.  
 
 **USAGE**  
