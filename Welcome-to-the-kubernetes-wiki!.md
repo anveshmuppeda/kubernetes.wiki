@@ -89,10 +89,9 @@ kubectl label pod/metadata-demo group-
 ```
 ### Taints and Tolerations
 Update the taints on one or more nodes.
-A taint consists of a key, value, and effect. As an argument here, it is expressed as key=value:effect.
-The key must begin with a letter or number, and may contain letters, numbers, hyphens, dots, and underscores, up to 253 characters.
-Optionally, the key can begin with a DNS subdomain prefix and a single '/', like example.com/my-app.
-The value is optional. If given, it must begin with a letter or number, and may contain letters, numbers, hyphens, dots, and underscores, up to 63 characters.  
+A taint consists of a key, value, and effect. As an argument here, it is expressed as key=value:effect.  
+
+If a pod has tolerations that match the taints on a node, the scheduler will place the pod on that node. If there are no taints on the node, then any pod with or without tolerations can be scheduled on the node.  
 
 The effect must be 
 * NoSchedule
@@ -104,6 +103,10 @@ Currently taint can only apply to node.
 **USAGE**  
 ```
 $ kubectl taint NODE NAME KEY_1=VAL_1:TAINT_EFFECT_1
+$ kubectl taint nodes nodename dedicated=special-user:NoSchedule
+```
+For Untaint-  
+```
 $ kubectl taint nodes nodename dedicated=special-user:NoSchedule
 ```
 You specify a toleration for a pod in the PodSpec. Both of the following tolerations "match" the taint created by the kubectl taint line above, and thus a pod with either toleration would be able to schedule onto node1.  
