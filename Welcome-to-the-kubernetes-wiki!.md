@@ -105,9 +105,9 @@ Currently taint can only apply to node.
 $ kubectl taint NODE NAME KEY_1=VAL_1:TAINT_EFFECT_1
 $ kubectl taint nodes nodename dedicated=special-user:NoSchedule
 ```
-For Untaint-  
+For Untaint  
 ```
-$ kubectl taint nodes nodename dedicated=special-user:NoSchedule
+$ kubectl taint nodes nodename dedicated=special-user:NoSchedule-
 ```
 You specify a toleration for a pod in the PodSpec. Both of the following tolerations "match" the taint created by the kubectl taint line above, and thus a pod with either toleration would be able to schedule onto node1.  
 ```
