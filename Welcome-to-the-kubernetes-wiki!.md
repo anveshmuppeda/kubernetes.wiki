@@ -99,6 +99,7 @@ The effect must be
 * PreferNoSchedule
 * NoExecute  
 Currently taint can only apply to node.  
+
 **USAGE**  
 ```
 $ kubectl taint NODE NAME KEY_1=VAL_1:TAINT_EFFECT_1
