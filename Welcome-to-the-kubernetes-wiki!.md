@@ -64,7 +64,8 @@ Command to override the existing definitions:
 ### Deployment
 ### Daemonset
 ### Statefulset
-### Labels and Selector  
+### Labels and Selector 
+As their name suggests, label selectors allow you to identify the objects you have tagged with particular labels. Label selectors can either be equality-based or set-based. Equality-based label selectors work by specifying an exact value that you want to match against. If you provide multiple selectors, all of them must be satisfied to qualify as a match.   
 ```
 metadata:
   name: label-demo
